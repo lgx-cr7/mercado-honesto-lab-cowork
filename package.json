@@ -1,0 +1,53 @@
+{
+  "name": "mercado-honesto-lab",
+  "version": "0.1.0",
+  "description": "Prévia de mercado honesto com dados fictícios. Nenhum dado real.",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:unit": "vitest run --coverage",
+    "test:e2e": "playwright test --trace off",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:content": "node scripts/check-content.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:html": "html-validate web/index.html",
+    "mutation": "stryker run",
+    "serve": "node scripts/serve.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lgx-cr7/mercado-honesto-lab-cowork.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/lgx-cr7/mercado-honesto-lab-cowork/issues"
+  },
+  "homepage": "https://github.com/lgx-cr7/mercado-honesto-lab-cowork#readme",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@stryker-mutator/core": "^10.2.0",
+    "@stryker-mutator/vitest-runner": "^10.2.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "fast-check": "^5.0.1",
+    "globals": "^17.15.1",
+    "html-validate": "^11.30.0",
+    "prettier": "^3.10.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "qs": "6.16.1",
+    "minimatch": "11.0.22"
+  }
+}
